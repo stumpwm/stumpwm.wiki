@@ -22,6 +22,7 @@ sbcl --load quicklisp.lisp --eval '(quicklisp-quickstart:install)'
 (ql:add-to-init-file)
 (ql:quickload "clx")
 (ql:quickload "cl-ppcre")
+(ql:quickload "alexandria")
 (sb-ext:quit) ;; or just ^D
 autoconf
 ./configure --with-lisp=sbcl --prefix=/usr/local
