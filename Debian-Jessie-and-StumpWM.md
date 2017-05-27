@@ -68,7 +68,7 @@ distribution for more information.
 The above (`/usr/share/common-lisp...`) indicates that Quicklisp is loading packages installed from `apt`. Confirm this by:
 ```
 user@host:~$ dpkg -l | grep -i clx
-ii  cl-clx-sbcl                          0.7.4-5                              amd64        X11 Common Lisp client library for SBCL
+ii  cl-clx-sbcl   0.7.4-5   amd64     X11 Common Lisp client library for SBCL
 user@host:~$
 ```
 
