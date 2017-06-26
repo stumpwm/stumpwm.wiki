@@ -694,3 +694,16 @@ The snippet below will ensure that certain window classes always get fixed windo
 
 (add-hook *new-window-hook* 'renumber-window-by-class)
 ```
+
+## Automatic reordering of window numbers ##
+
+Heavy multitasking can result in gaps in your window ordering. While the standard `C-t <backspace>` binding for `repack-window-numbers` solves this problem, it has to be invoked manually.
+
+This hook automatically repacks your windows when one is killed or withdrawn:
+
+```cl
+(stumpwm:add-hook stumpwm:*destroy-window-hook*
+                  #'(lambda (win) (stumpwm:repack-window-numbers)))
+```
+
+(Unfortunately it doesn't work when moving a window to another group.)
