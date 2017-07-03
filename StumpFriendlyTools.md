@@ -10,7 +10,7 @@ Here is a list of other software that helps you lead a keyboard-driven life.
   extension for using Emacs-keybindings with Firefox.
 * [Vimperator](http://www.vimperator.org/vimperator) : a Firefox extension
   for using Vim-keybindings with Firefox.
-* [wmjump](http://code.google.com/p/wmjump/) : a multi-colored menu for
+* [wmjump](https://github.com/amkhlv/wmjump) : a multi-colored menu for
   switching windows and groups.
 
 Other potential useful software:
