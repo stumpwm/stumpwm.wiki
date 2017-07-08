@@ -31,7 +31,6 @@ Documentation
 * [[Mounting Storage Devices | Mounting-Storage-Devices]]: How to (auto)mount storage devices
 * [[SetUp]]: Legacy instructions for non-standard build paths
 * [[Compiling SBCL | CompilingSBCL]]: A step by step on compiling SBCL
-* [[Compiling CLISP | CompilingCLISP]]: instructions to get CLISP running from CVS
 * [[Freezes]]: A page discussing debugging techniques if stumpwm
 * [[Enscript Stumpwm code PDF | EnscriptStumpWMCodePDF]]: HowTo dump
   the source to pdf
