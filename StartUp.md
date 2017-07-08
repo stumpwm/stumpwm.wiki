@@ -1,3 +1,24 @@
+# Introduction
+
+There are two main ways of starting StumpWM depending on wether you use a login manager or a straight .xinitrc or .xsession. Using a login manager will allow you to switch between multiple window managers/desktop environments depending on your preference while the other options will directly open StumpWM bypassing the login manager. Using the login manager method will be more useful if you use a Linux Distribution which starts X11 and a Login Manager by default.
+
+## Using a Login Manager
+
+Create the file stumpwm.desktop in /usr/share/xsessions/ containing the following:
+
+```
+[Desktop Entry]
+Encoding=UTF-8
+Name=StumpWM
+Comment=Login using StumpWM
+Exec=/path/to/stumpwm-binary
+Type=XSession
+```
+
+Remember to change /path/to/stumpwm-binary to the correct path. If you installed StumpWM using "$ sudo make install" the path will be /usr/local/bin/stumpwm
+
+## Using .xinitrc or .xsession
+
 Place
 
 ```
@@ -25,7 +46,7 @@ it, as well as changing some important X11 "features" like the bell or
 sticky keys.  Finally it launches stumpwm with the ssh-agent so that
 you can manage ssh keys appropriately.
 
-## Start Script ##
+# Start Script
 Shell script meant to be executed as end client from xinitrc (or xsession or
 any script you start stumpwm from)
 
@@ -43,7 +64,7 @@ Obtain it here:
 [[StumpWMStartScript]]
 
 
-### Learning the Ropes
+# Learning the Ropes
 
 StumpWM's makefile also builds stumpwm.info. It contains all sorts of
 information, including beginner's.
