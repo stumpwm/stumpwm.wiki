@@ -26,7 +26,7 @@ Tell git about yourself (it can't guess):
 
 Hack the Stump:
 
-    $ vi core.lisp
+    $ emacs core.lisp
 
 Commit your changes ($EDITOR will be invoked for your log message, or use git with -m "log message"):
 
