@@ -12,6 +12,10 @@ Build StumpWM
     $ cd stumpwm
     $ autoconf && ./configure && make
 
+To install StumpWM in its default location
+
+    $ sudo make install
+
 Let's make a mess!
 ------------------
 
