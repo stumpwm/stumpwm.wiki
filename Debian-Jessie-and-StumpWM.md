@@ -13,7 +13,7 @@ Although there is a [Debian package](https://packages.debian.org/jessie/stumpwm)
 I prefer SBCL to CLISP, as it's better-maintained, but you can apparently run with CLISP too.
 
 ```sh
-sudo apt-get install sbcl autoconf # consider sbcl-doc and sbcl-source as well
+sudo apt-get install sbcl autoconf texinfo # consider sbcl-doc and sbcl-source as well
 git clone https://github.com/stumpwm/stumpwm.git # git source
 cd stumpwm
 curl -O http://beta.quicklisp.org/quicklisp.lisp # get Quicklisp
