@@ -3,6 +3,9 @@
    sudo apt install stumpwm
    #+END_SRC
 2. Logout
+   #+BEGIN_SRC sh
+   gnome-session-quit
+   #+END_SRC
 3. Enter username and password
 4. Select "StumpWM" in "Setting" beside "Login"
 5. Click "Login"
