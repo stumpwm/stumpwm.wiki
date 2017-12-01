@@ -52,7 +52,7 @@ community.
  + [[https://github.com/jdfight/stumpwm-cmus][stumpwm-cmus]] :: Cmus playback control and browsing integration
  + [[https://github.com/mmaul/power][power]] :: Suspend and hibernate commands
  + [[https://github.com/tpine/base16-stumpwm][base16-stumpwm]] :: Basic theming engine for StumpWM
- + [[https://github.com/juki-pub/stumpbuffer]] :: An IBuffer inspired tool to control Stumpwm from Emacs 
+ + [[https://github.com/juki-pub/stumpbuffer][StumpBuffer] :: An IBuffer inspired tool to control Stumpwm from Emacs 
 
 * Restructuring contrib (brainstorming)
 A lot of this has been implemented with the current module system,
