@@ -12,7 +12,7 @@ GNOME and KDE are Desktop Environments while StumpWM is /just/ a Window Manager.
   udisks --mount /dev/sdb1
 #+end_src
 
-In Ubuntu 16.04, there's no executable called `udisks', use `udiskctl' instead:
+In Ubuntu 16.04, there's no executable called `udisks'. If this is the case, use `udiskctl' instead:
 
 #+begin_src sh
   udisksctl mount -b /dev/sdb1
