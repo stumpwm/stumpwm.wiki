@@ -1,13 +1,10 @@
-This is the stumpwm FAQ. If you have a FAQ but don't have the answer, put it up anyway and hopefully someone will answer it. Asking in the IRC channel (#stumpwm on freenode) may also yield good results!
+This is the stumpwm FAQ. If you have a FAQ but don't have the answer,
+put it up anyway and hopefully someone will answer it. Asking in the
+IRC channel (#stumpwm on freenode) may also yield good results!
 
 ## How Do I build Stumpwm?
 
-
-If you intend to use sbcl you need to install portable-clx.
-If you're using clisp, make sure it has been compiled with mit-clx.
-As of clisp 2.42, new-clx should be good enough to run stumpwm.
-
-Building stumpwm from CVS requires that you build the configure script:
+Building stumpwm from Git requires that you build the configure script:
 
 ```sh
 $ autoconf
@@ -17,16 +14,6 @@ If there's already a configure script then just run it.
 
 ```sh
 $ ./configure
-```
-By default StumpWM elects sbcl. You can explicitly use clisp this way:
-
-```sh
-$ ./configure --with-lisp=clisp
-```
-If your lisps are in strange places you may need to tell the script where to find them:
-
-```sh
-$ ./configure --with-sbcl=/home/sabetts/opt/bin/sbcl --with-clisp=/usr/local/downstairs/to/the/left/clisp
 ```
 Now build it:
 
@@ -57,7 +44,7 @@ The Windows key has also been known to be #133.If it doesn't work for you, you
 might want to run xev to find the number of your windows key.
 
 First, you need to map your windows key to a X key, for example F20. Do `xmodmap
--e "keycode 115 = F20"`. You may need to clear it first with `xmodmap -e "clear mod4"`.
+-e "keycode 115 = F20"`. You may need to clear it first with `xmodmap -e "clear mod5"`.
 
 If you are going to use this setup permanently, you
 might want to add this mapping statically by adding a line with the above
@@ -118,13 +105,9 @@ $ makeinfo stumpwm.texi
 
 ## What lisps does StumpWM currently work on? Which one should I choose?
 
-Right now it runs on SBCL, CLISP, and (recently) OpenMCL. It probably runs on others, but they haven't been tested.
+Right now it runs on SBCL.  Previously it ran on others, but they are no longer supported.
 
-Some differences of stumpwm on SBCL and CLISP are:
-* with SBCL, the binary is bigger (ex: 32 Mb), with CLISP smaller
-* Some users have reported SBCL being sluggish when compiled with multithreading. Users have also reported that this was fixed with SBCL version 1.0.16.
-
-See [[Compiling SBCL|CompilingSBCL]] and [[Compiling CLISP|CompilingCLISP]].
+See [[Compiling SBCL|CompilingSBCL]].
 
 ## I'm coming from ratpoison and I want to convert my rc file to work with StumpWM. Where do I start?
 
@@ -159,9 +142,6 @@ is jam packed with features and functionality or bloated. Dumping an image, as
 stumpwm does, is the equivalent of statically linking all the dependency
 libraries in a C program.
 
-However, sbcl is not your only choice. clisp works well and is significantly
-smaller.
-
 ## How do I pull windows with numbers higher than 9?
 
 
@@ -179,43 +159,6 @@ Although this does not fix the problem, this workaround in ~/.stumpwmrc works:
 ;; To map the help on C-t AltGr-q:
 (define-key *shift-map* (kbd "q") "help")
 ```
-
-## My system lags something horrible when I use StumpWM with SBCL
-
-It would seem that SBCL threading in combination with StumpWM causes this. You
-could switch to clisp or rebuild SBCL without thread support. Note that users
-have reported SBCL version 1.0.16 fixed the multi-threading issues, so try a more
-recent version!
-
-## Why don't the message windows disappear?
-
-mit-clx, used with clisp, doesn't support timeouts. Use new-clx instead.
-Alternatively, the problem can be worked around by periodically sending
-meaningless X events, thereby breaking mit-clx's blocking read and returning
-control to StumpWM (to do things like unmap those message windows.)
-
-Put the following in your ~/.xinitrc file, before the call to StumpWM:
-
-
-    (while sleep 1; do xprop -root -f FOO 8s -set FOO foo; done )&
-
-This will give StumpWM timers a one-second resolution, which is sufficient
-for clearing message windows and updating the mode-line.
-
-## I'm using clisp. Why does my build fail with a message about cl-ppcre?
-
-
-You need cl-ppcre to build stumpwm. The stumpwm releases come with a copy but if
-you're running stumpwm from git, you need to grab yourself one. Here are the
-steps:
-
-* download and unpack cl-ppcre somewhere nice. I'll assume you've unpacked it in ~/contrib/
-* Now you can go to the stumpwm directory and run:
-
-```sh
-$ ./configure --with-lisp=clisp --with-clisp=~/bin/clisp --with-ppcre=~/contrib/cl-ppcre-1.3.0 && make
-```
-Note that praying is no longer required.
 
 ## Can I use a panel and still use the built in mode-line?
 
