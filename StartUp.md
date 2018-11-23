@@ -1,4 +1,90 @@
-# Introduction
+# Installation
+
+A runnable StumpWM installation consists of 3 parts:
+- Common Lisp REPL
+- StumpWM Lisp package and its dependencies
+- Executable file as entry point
+
+Besides compiling it manually introduced in README file, there are some
+optional ways introduced below.
+
+It is highly recommended to use Roswell to manage your Lisp REPL. See its
+[GitHub page](https://github.com/roswell/roswell/) for more instructions.
+
+## Install via Roswell
+
+This method makes it easy to upgrade StumpWM together with other Lisp packages
+using `ql:update-all-dists`.
+
+To install StumpWM, run `ros run` or open the Lisp REPL. If it is the first
+time you use Roswell, it might take a while to download Lisp REPL.
+
+After that, run the following:
+
+```
+* (ql:quickload :stumpwm)
+```
+
+This will install StumpWM as Lisp package into your system.
+
+However, in order to launch it through login manager or `.xinitrc`, an
+executable file must be created. Follow the following steps to do so:
+
+```
+$ ros init stumpwm
+```
+
+This will create an executable file named `stumpwm.ros`. Edit it according to
+the following example:
+
+```
+#!/bin/sh
+#|-*- mode:lisp -*-|#
+#|
+exec ros -Q -- $0 "$@"
+|#
+
+(progn 
+  #+quicklisp (ql:quickload '(stumpwm) :silent t))
+
+(defpackage :ros.script.stumpwm.3749863733
+  (:use :cl))
+(in-package :ros.script.stumpwm.3749863733)
+
+(defun main (&rest argv)
+  (declare (ignorable argv))
+  (stumpwm:stumpwm))
+```
+
+Then place `stumpwm.ros` file to wherever you like and make it the entry
+point of this awesome WM.
+
+## Install via Package Manager
+
+Some Linux distributions provides StumpWM in package repository.
+
+For Ubuntu:
+
+```
+$ sudo apt install stumpwm
+```
+
+For Gentoo:
+
+```
+$ sudo emerge --ask x11/wm/stumpwm
+
+```
+
+For Arch Linux please see the [official
+wiki](https://wiki.archlinux.org/index.php/stumpwm).
+
+Usually the system package contains an executable file named `stumpwm`, which
+serves as the entry point of StumpWM.
+
+Afterwards, the StumpWM will be updated along with your other packages.
+
+# Starting StumpWM
 
 There are two main ways of starting StumpWM depending on wether you use a login manager or a straight .xinitrc or .xsession. Using a login manager will allow you to switch between multiple window managers/desktop environments depending on your preference while the other options will directly open StumpWM bypassing the login manager. Using the login manager method will be more useful if you use a Linux Distribution which starts X11 and a Login Manager by default.
 
@@ -62,7 +148,6 @@ You'll probably have to modify it to reflect your settings.
 
 Obtain it here:
 [[StumpWMStartScript]]
-
 
 # Learning the Ropes
 
