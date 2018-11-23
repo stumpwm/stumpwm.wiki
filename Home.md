@@ -17,12 +17,12 @@ What is Stumpwm?
 Documentation
 -------------
 ### Common
+* [[StartUp]]:  Quick start to use and modify StumpWM (Info on the
+  info manual)
 * [[FAQ]]: Frequently Asked Questions
 * [[Customize]]: User contributed .stumpwmrc files and how to write them
 * [[Using Frames and Windows | Frames-and-Windows]]: Working with StumpWM's most basic layout commands
 * [[Git]]: Using git with StumpWM (a mini tutorial)
-* [[StartUp]]:  Quick start to use and modify StumpWM (Info on the
-  info manual)
 * [[Xubuntu (XFCE) and StumpWM | Xubuntu-XFCE-AndStumpWM]]: A quick-HowTo
 * [[Ubuntu 12.04 + Gnome + StumpWM | Ubuntu-12.04-and-Gnome-and-StumpWM]]: A 90%-working config
 * [[Debian Jessie + StumpWM | Debian-Jessie-and-StumpWM]]
