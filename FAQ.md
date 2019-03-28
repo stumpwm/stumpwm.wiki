@@ -299,3 +299,7 @@ channel: #stumpwm on irc.freenode.net. Both are pretty helpful.
 
 [This](http://www.kaashif.co.uk/2015/06/28/hacking-stumpwm-with-common-lisp/index.html) blog post will help you to get started.
 
+## StumpWM crashes after several hours due to a memory leak
+
+This isn't an issue with StumpWM specifically, but rather with rendering TTF fonts. Switching to a bitmap font should fix the issue. The application xfontsel can be used to generate X Logical Font Description string. The relevant github issues are [#474](https://github.com/stumpwm/stumpwm/issues/474) and [#592](https://github.com/stumpwm/stumpwm/issues/592). 
+
