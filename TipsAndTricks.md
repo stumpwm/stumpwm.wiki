@@ -761,3 +761,38 @@ update: added protection against bad functions that error via unwind-protect"
                (funcall func cwin))
         (remove-hook *focus-window-hook* 'with-window-hanger)))))
 ```
+
+
+## Raise/Pull a window or run command from menu ##
+This builds on run-or-raise to allow one to pick a window from a menu or select "NEW" to run the command. The command is also run if no windows are found. If a window is selected and visible it is raised, otherwise it is pulled
+````
+(defun run-raise-pull-list (cmd props &key prompt
+					(all-groups *run-or-raise-all-groups*)
+					(all-screens *run-or-raise-all-screens*)
+					(filter-pred *window-menu-filter*)
+					(fmt *window-format*))
+  "run-raise-pull-list opens a menu to choose either an existing window, or 
+execute a command. If no windows match props, the command is run. This is built 
+on run-or-raise"
+  (let ((windows (find-matching-windows props all-groups all-screens)))
+    (if (not windows)
+	(run-shell-command cmd)
+	(let* ((table  `(("NEW" (,cmd))
+			 ,@(mapcar (lambda (el)
+				     (list (format-expand
+					    *window-formatters* fmt el)
+					   el))
+				   windows)))
+	       (result
+		(second
+		 (select-from-menu (current-screen) table prompt
+				   1 nil filter-pred))))
+	  (cond ((not result)
+		 '())
+		((stringp (car result))
+		 (run-shell-command (car result)))
+		((window-visible-p result)
+		 (group-focus-window (current-group) result))
+		(t 
+		 (pull-window result)))))))
+````
