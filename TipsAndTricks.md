@@ -777,7 +777,7 @@ on run-or-raise"
   (let ((windows (find-matching-windows props all-groups all-screens)))
     (if (not windows)
 	(run-shell-command cmd)
-	(let* ((table  `(("NEW" (,cmd))
+	(let* ((table  `(("NEW" ,cmd)
 			 ,@(mapcar (lambda (el)
 				     (list (format-expand
 					    *window-formatters* fmt el)
@@ -789,8 +789,8 @@ on run-or-raise"
 				   1 nil filter-pred))))
 	  (cond ((not result)
 		 '())
-		((stringp (car result))
-		 (run-shell-command (car result)))
+		((stringp result)
+		 (run-shell-command result))
 		((window-visible-p result)
 		 (group-focus-window (current-group) result))
 		(t 
