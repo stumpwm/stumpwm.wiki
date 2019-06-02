@@ -765,7 +765,7 @@ update: added protection against bad functions that error via unwind-protect"
 
 ## Raise/Pull a window or run command from menu ##
 This builds on run-or-raise to allow one to pick a window from a menu or select "NEW" to run the command. The command is also run if no windows are found. If a window is selected and visible it is raised, otherwise it is pulled
-````
+```` cl
 (defun run-raise-pull-list (cmd props &key prompt
 					(all-groups *run-or-raise-all-groups*)
 					(all-screens *run-or-raise-all-screens*)
