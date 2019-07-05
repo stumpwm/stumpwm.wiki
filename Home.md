@@ -26,6 +26,7 @@ Documentation
 * [[Xubuntu (XFCE) and StumpWM | Xubuntu-XFCE-AndStumpWM]]: A quick-HowTo
 * [[Ubuntu 12.04 + Gnome + StumpWM | Ubuntu-12.04-and-Gnome-and-StumpWM]]: A 90%-working config
 * [[Debian Jessie + StumpWM | Debian-Jessie-and-StumpWM]]
+* [[Ubuntu 19.04 + StumpWM built from source | Ubuntu-19.04-Basic-Setup---stumpwm-built-from-source]]
 
 ### Esoteric
 * [[Mounting Storage Devices | Mounting-Storage-Devices]]: How to (auto)mount storage devices
