@@ -58,6 +58,14 @@ Then, set StumpWM to use the "F20" key (== your left windows key) by adding
 `kbd`! Alternatively you can use `stumpwm:kbd` instead of `kbd` and omit
 `(in-package :stumpwm)`.
 
+**Update**: On more recent versions of distributions based on Gnome, such as Debian and Ubuntu, the windows key has already been mapped to _super_, which means it can be used in key bindings using the lower case 's' letter. For example, to make the windows key the prefix key, you can do
+
+````
+(set-prefix-key (kbd "s-t"))
+````
+
+to change the prefix from control-t to super-t i.e. windows key plus t
+
 ## How do I make keybindings that don't use the prefix key?
 
 Use the `*top-map*` rather than the `*root-map*`. For example,
