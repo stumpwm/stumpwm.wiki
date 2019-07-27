@@ -19,14 +19,14 @@ What is Stumpwm?
 
 Documentation
 ---
-### Common
+#### Common
 * [[StartUp]]:  Quick start to use and modify StumpWM (Info on the
   info manual)
 * [[FAQ]]: Frequently Asked Questions
 * [[Customize]]: User contributed .stumpwmrc files and how to write them
 * [[Building StumpWM]] : Get StumpWM latest features
 
-Customizations:
+#### Customizations:
 ---
 * [[Modules | Modules]]: Add more features to StumpWM
 * [[Tips and Tricks | TipsAndTricks]]: Don't feel like browsing through a whole .stumpwmrc for gems of wisdom?
@@ -39,7 +39,7 @@ Help us:
 * [[Debugging reproducible crashing bugs | Debugging-reproducible-crashing-bugs-or-when-crash-StumpWM-is-likely-to-Crash ]]
 * [[Freezes]]: A page discussing debugging techniques if stumpwm
 
-### More:
+More:
 ---
 
 You can find more specific information in the side panel, but here goes some:
