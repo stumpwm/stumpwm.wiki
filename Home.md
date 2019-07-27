@@ -15,7 +15,7 @@ What is Stumpwm?
 
 * [[Background]]: The history behind StumpWM
 * [[Basic Concepts | Basic-Concepts]]: Learn some basic usage commands
-* [[What is Lisp | WhatIsLisp]]: Lisp, the programming language
+* [[What is Lisp]]: Lisp, the programming language
 
 Documentation
 ---
