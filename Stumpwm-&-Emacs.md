@@ -1,3 +1,6 @@
+# Emacsclient
+
+
 If Emacs is invoked by emacslient from a command line, raise the emacs window.
 After press `C-x #`, the window turn auto back.
 
