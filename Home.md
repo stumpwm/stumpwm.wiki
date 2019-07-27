@@ -37,7 +37,7 @@ Help us:
 ---
 * [[Bugs]]: How to file a bug report
 * [[Suggested improvements | SuggestedImprovements]]
-* [[Debugging reproducible crashing bugs | Debugging-reproducible-crashing-bugs-or-when-crash-StumpWM-is-likely-to-Crash ]]
+* [[Debugging reproducible crashing bugs ]]: More info on how debug StumpWM crashes
 * [[Freezes]]: A page discussing debugging techniques if stumpwm
 
 More:
@@ -51,4 +51,3 @@ You can find more specific information in the side panel, but here goes some:
   the source to pdf
 * [Emacspeak support](http://tvraman.github.io/emacspeak/blog/stumpwm-setup.html): Speech-Enabling StumpWM For Eyes-Free Use
 * [[Stump-friendly Tools | StumpFriendlyTools]]: other software that works particularly well with keyboard control and/or StumpWM
-* [[Grabbed Pointer | GrabbedPointer]]: Change default "white square" cursor
