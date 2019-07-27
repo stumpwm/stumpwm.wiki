@@ -26,8 +26,7 @@ Documentation
 * [[Customize]]: User contributed .stumpwmrc files and how to write them
 * [[Building StumpWM]] : Get StumpWM latest features
 
-#### Customizations:
----
+#### Customizations
 * [[Modules | Modules]]: Add more features to StumpWM
 * [[Tips and Tricks | TipsAndTricks]]: Don't feel like browsing through a whole .stumpwmrc for gems of wisdom?
 * [[Setting Up a Desktop Environment | Setting-Up-a-Desktop-Environment]]: Making your desktop more comfortable.
