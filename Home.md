@@ -13,6 +13,8 @@ Here you will find about how to use and improve your experience using [StumpWM](
 What is Stumpwm?
 ---
 
+A Window Manager written entirely in Common Lisp, adhering to a minimalist philosophy as far as window decorations and other frills go but with the potential to have a tremendous feature-set and to be more-or-less infinitely customizable due to its lisp implementation.
+
 * [[Background]]: The history behind StumpWM
 * [[Basic Concepts | Basic-Concepts]]: Learn some basic usage commands
 * [[What is Lisp]]: Lisp, the programming language
