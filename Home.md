@@ -22,12 +22,10 @@ Documentation
 * [[FAQ]]: Frequently Asked Questions
 * [[Customize]]: User contributed .stumpwmrc files and how to write them
 * [[Using Frames and Windows | Frames-and-Windows]]: Working with StumpWM's most basic layout commands
-* [[Git]]: Using git with StumpWM (a mini tutorial)
-* [[Xubuntu (XFCE) and StumpWM | Xubuntu-XFCE-AndStumpWM]]: A quick-HowTo
-* [[Ubuntu 12.04 + Gnome + StumpWM | Ubuntu-12.04-and-Gnome-and-StumpWM]]: A 90%-working config
-* [[Debian Jessie + StumpWM | Debian-Jessie-and-StumpWM]]
-* [[Ubuntu 19.04 + StumpWM built from source | Ubuntu-19.04-Basic-Setup---stumpwm-built-from-source]]
+* [[Building StumpWM]] : Get StumpWM latest features
 
+
+### Building From sources:
 ### Esoteric
 * [[Mounting Storage Devices | Mounting-Storage-Devices]]: How to (auto)mount storage devices
 * [[SetUp]]: Legacy instructions for non-standard build paths
@@ -57,6 +55,5 @@ Developer Zone
 * [[Bugs]]: How to file a bug report
 * [[Suggested improvements | SuggestedImprovements]]
 * [[Debugging reproducible crashing bugs | Debugging-reproducible-crashing-bugs-or-when-crash-StumpWM-is-likely-to-Crash ]]
-
 
 
