@@ -28,7 +28,7 @@ Documentation
 
 #### Customizations
 * [[Modules | Modules]]: Add more features to StumpWM
-* [[Tips and Tricks | TipsAndTricks]]: Don't feel like browsing through a whole .stumpwmrc for gems of wisdom?
+* [[Tips and Tricks]]: Don't feel like browsing through a whole .stumpwmrc for gems of wisdom?
 * [[Setting Up a Desktop Environment | Setting-Up-a-Desktop-Environment]]: Making your desktop more comfortable.
 
 Help us:
