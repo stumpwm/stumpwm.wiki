@@ -5,14 +5,13 @@ A runnable StumpWM installation consists of 3 parts:
 - StumpWM Lisp package and its dependencies
 - Executable file as entry point
 
-Besides compiling it manually introduced in README file, there are some
+Besides compiling StumpWM manually,  introduced in [README file](https://github.com/stumpwm/stumpwm/blob/master/README.md), there are some
 optional ways introduced below.
 
 ## Install via Package Manager
 
-StumpWM is available in most Linux Distributions package repositories for easy install.
+StumpWM is available in most Linux Distributions package repositories for easy install:
 
-------
 For Debian/Ubuntu: ` $ sudo apt install stumpwm `
 
 For Fedora: ` sudo dnf install stumpwm `
