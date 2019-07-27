@@ -13,9 +13,9 @@ Here you will find about how to use and improve your experience using [StumpWM](
 What is Stumpwm?
 ---
 
-* [[Background]]
-* [[Basic Concepts | Basic-Concepts]]
-* [[What is Lisp | WhatIsLisp]]
+* [[Background]]: The history behind StumpWM
+* [[Basic Concepts | Basic-Concepts]]: Learn some basic usage commands
+* [[What is Lisp | WhatIsLisp]]: Lisp, the programming language
 
 Documentation
 ---
@@ -24,7 +24,6 @@ Documentation
   info manual)
 * [[FAQ]]: Frequently Asked Questions
 * [[Customize]]: User contributed .stumpwmrc files and how to write them
-* [[Using Frames and Windows | Frames-and-Windows]]: Working with StumpWM's most basic layout commands
 * [[Building StumpWM]] : Get StumpWM latest features
 
 Customizations:
@@ -43,8 +42,9 @@ Help us:
 ### More:
 ---
 
-You can find more specific information in the side panel, but here goes some interesting one:
- 
+You can find more specific information in the side panel, but here goes some:
+
+* [[Using Frames and Windows | Frames-and-Windows]]: Working with StumpWM's most basic layout commands
 * [[Mounting Storage Devices | Mounting-Storage-Devices]]: How to (auto)mount storage devices
 * [[Enscript Stumpwm code PDF | EnscriptStumpWMCodePDF]]: HowTo dump
   the source to pdf
