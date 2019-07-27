@@ -25,8 +25,11 @@ For Arch Linux: [official wiki](https://wiki.archlinux.org/index.php/stumpwm).
 
 Some package managers can provide packages not available on your distro, easily installable alongside your distro package manager without conflicts:
 
-[GNU GUix](https://guix.gnu.org):  `$ guix package -i stumpwm` 
-How to install: https://guix.gnu.org/manual/en/html_node/Binary-Installation.html
+[QuickLisp](https://www.quicklisp.org/beta/): ` $ (ql:quickload "stumpwm") `
+
+[GNU GUix](https://guix.gnu.org/manual/en/html_node/Binary-Installation.html):  `$ guix package -i stumpwm` 
+
+[Nix](https://nixos.org/nix/):  ` $ nix-env --install stumpwm `
 
 ## Install via Roswell
 
