@@ -24,8 +24,6 @@ Documentation
 * [[Using Frames and Windows | Frames-and-Windows]]: Working with StumpWM's most basic layout commands
 * [[Building StumpWM]] : Get StumpWM latest features
 
-
-### Building From sources:
 ### Esoteric
 * [[Mounting Storage Devices | Mounting-Storage-Devices]]: How to (auto)mount storage devices
 * [[SetUp]]: Legacy instructions for non-standard build paths
