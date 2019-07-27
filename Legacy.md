@@ -1,4 +1,4 @@
-Some legacy Tips:
+Some legacy Tips, either wont work anymore, or are from early 2012:
 
 # Another way to handle the Gimp
 
