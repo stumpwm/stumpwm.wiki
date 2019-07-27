@@ -6,9 +6,9 @@ Here you will find about how to use and improve your experience using [StumpWM](
 
 ## Join us:
 
-**Mailing list** :<https://lists.nongnu.org/mailman/listinfo/stumpwm-devel>
+**Mailing list** : <https://lists.nongnu.org/mailman/listinfo/stumpwm-devel>
 
-**IRC channel**:  #stumpwm on irc.freenode.net
+**IRC channel**:  #stumpwm on [irc.freenode.net](https://freenode.net)
 
 What is Stumpwm?
 ---
