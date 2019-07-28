@@ -1,5 +1,3 @@
-# Building StumpWM Using git #
-
 The Git Way:
 -------------------
 
