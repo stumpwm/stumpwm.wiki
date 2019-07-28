@@ -19,3 +19,4 @@ There are many example .stumpwmrc files floating around the internet, Google is 
 * [billzimmerly](https://gist.github.com/dbjergaard/8776184): Show's how to create a custom app menu and run conky
 * [tpine](https://github.com/tpine/.stumpwm.d): .stumpwm.d example
 * [hjones](https://github.com/herbertjones/my-stumpwm-config): ~/.config/stumpwm/ example with summary and highlights.
+* [gwen](http://stumpwm.elektrubadur.se/cgi-bin/wiki/paste.lisp)
