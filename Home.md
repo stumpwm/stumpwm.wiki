@@ -31,23 +31,12 @@ Documentation
 #### Customizations
 * [[Modules | Modules]]: Add more features to StumpWM
 * [[Tips and Tricks]]: Don't feel like browsing through a whole .stumpwmrc for gems of wisdom?
-* [[Setting Up a Desktop Environment | Setting-Up-a-Desktop-Environment]]: Making your desktop more comfortable.
+* [[StumpWM as Desktop Environment]]: Making your desktop more comfortable.
 
 Help us:
 ---
 * [[Bugs]]: How to file a bug report
-* [[Suggested improvements | SuggestedImprovements]]
+* [[Suggested improvements]]
 * [[Debugging reproducible crashing bugs ]]: More info on how debug StumpWM crashes
 * [[Freezes]]: A page discussing debugging techniques if stumpwm
 
-More:
----
-
-You can find more specific information in the side panel, but here goes some:
-
-* [[Using Frames and Windows | Frames-and-Windows]]: Working with StumpWM's most basic layout commands
-* [[Mounting Storage Devices | Mounting-Storage-Devices]]: How to (auto)mount storage devices
-* [[Enscript Stumpwm code PDF | EnscriptStumpWMCodePDF]]: HowTo dump
-  the source to pdf
-* [Emacspeak support](http://tvraman.github.io/emacspeak/blog/stumpwm-setup.html): Speech-Enabling StumpWM For Eyes-Free Use
-* [[Stump-friendly Tools | StumpFriendlyTools]]: other software that works particularly well with keyboard control and/or StumpWM
