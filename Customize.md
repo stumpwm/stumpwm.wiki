@@ -1,6 +1,6 @@
 # Init file
 
-As StumpWM boots up, it will provide all features you requiredx in your init file.
+As StumpWM boots up, it will provide all features you required in your custom init file.
 
 ## Default locations
 
