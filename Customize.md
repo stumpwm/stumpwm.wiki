@@ -15,8 +15,8 @@ Only the first init file found will be used.
 
 There are also several hooks you can use to attach your hacks. Read the source or stumpwm.info for more details.
 
-[[StumpWM]] includes a sample `~/.stumpwmrc` called `sample-stumpwmrc.lisp`.
-[Consult the online version here](https://github.com/stumpwm/stumpwm/blob/master/sample-stumpwmrc.lisp)
+StumpWM repository includes a sample of init file called `sample-stumpwmrc.lisp`.
+[Get a copy here](https://github.com/stumpwm/stumpwm/blob/master/sample-stumpwmrc.lisp)
 
 # Contributed StumpWM Init files
 
