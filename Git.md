@@ -1,45 +1,45 @@
-# Using git with StumpWM #
+# Building StumpWM Using git #
 
-Just git it already:
+The Git Way:
 -------------------
 
 Clone the repository:
 
-    $ git clone git://github.com/stumpwm/stumpwm.git
+`$ git clone git://github.com/stumpwm/stumpwm`
 
 Build StumpWM
 
-    $ cd stumpwm
-    $ autoconf && ./configure && make
+`$ cd stumpwm`
+`$ autoconf && ./configure && make`
 
 To install StumpWM in its default location
 
-    $ sudo make install
+`$ sudo make install`
 
 Let's make a mess!
 ------------------
 
 Tell git about yourself (it can't guess):
 
-    $ git config --global user.name "John Doe"
-    $ git config --global user.email "johndoe@foo.com"
+`$ git config --global user.name "User Name"`
+`$ git config --global user.email "username@foo.com"`
 
 Hack the Stump:
 
-    $ emacs core.lisp
+`$ emacs core.lisp`
 
 Commit your changes ($EDITOR will be invoked for your log message, or use git with -m "log message"):
 
-    $ git commit -a
+`$ git commit -a`
 
 Review your changes:
 
-    $ git log origin..
+`$ git log origin..`
 
 Submit your commits to the mailing list:
 
-    $ git format-patch -o patches origin
-    $ git send-email --to "stumpwm-devel@nongnu.org" patches
+`$ git format-patch -o patches origin`
+`$ git send-email --to "stumpwm-devel@nongnu.org" patches`
 
 Working with development trees
 ------------------------------
@@ -50,13 +50,13 @@ to the upstream repository.
 
 Add a remote repository (ignoring the remote HEAD and only fetching one branch):
 
-    $ git remote add -f -m master -t master foo git://bar.org/~foo/stumpwm
+`$ git remote add -f -m master -t master foo git://bar.org/~foo/stumpwm`
 
 Check out a local (tracking) copy of the remote master:
 
-    $ git checkout --track -b foo-master foo/master
+`$ git checkout --track -b foo-master foo/master`
 
 Update:
 
-    (on branch foo-master)
-    $ git pull foo
+`(on branch foo-master)`
+`$ git pull foo`
