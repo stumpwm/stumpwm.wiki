@@ -33,7 +33,7 @@ Documentation
 * [[Tips and Tricks]]: Interesting Snippets from users. 
 * [[StumpWM as Desktop Environment]]: Making your desktop more comfortable.
 
-Help us:
+#### Help:
 ---
 * [[Bugs]]: How to file a bug report
 * [[Suggested improvements]]
