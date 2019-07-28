@@ -30,7 +30,7 @@ Documentation
 
 #### Customizations
 * [[Modules | Modules]]: Add more features to StumpWM
-* [[Tips and Tricks]]: Don't feel like browsing through a whole .stumpwmrc for gems of wisdom?
+* [[Tips and Tricks]]: Interesting Snippets from users. 
 * [[StumpWM as Desktop Environment]]: Making your desktop more comfortable.
 
 Help us:
