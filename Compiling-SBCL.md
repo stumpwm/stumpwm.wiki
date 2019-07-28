@@ -28,25 +28,9 @@ When it's done compiling, install it somewhere. You already have sbcl installed,
     $ export -n SBCL_HOME # it gets annoyed if this exists already
     $ INSTALL_ROOT=/home/yourusername/opt sh install.sh
 
-Now you need to tell sbcl where to find itself. So set `SBCL_HOME` to
-/home/yourusername/opt/lib/sbcl either in your .bashrc or in the shell where you
-build the stumpwm binary.
+Now you need to tell sbcl where to find itself. 
 
-To compile stumpwm you need that SBCL has some modules compiled:
-
-* [portable-clx](http://www.cliki.net/CLX)
-* cl-ppcre.
-
-That's relatively easy since SBCL includes asdf by default. Try to open sbcl and do:
-
-```cl
-    (require 'asdf)
-    (require 'asdf-install)
-    (asdf-install:install 'clx)
-    (asdf-install:install 'cl-ppcre)
-```
-
-Then build stumpwm. See [[SetUp]]
+Set `SBCL_HOME` to `/home/yourusername/common-lisp/sbcl` in your shell settings file, eg: `.bashrc`.
 
 Using clbuild
 -------------
