@@ -20,20 +20,19 @@ A Window Manager written entirely in Common Lisp, adhering to a minimalist philo
 
 Documentation
 ---
+
 #### Getting Started
 * [[StartUp]]:  Quick start to use StumpWM 
 * [[FAQ]]: Frequently Asked Questions
-* [[Building StumpWM]]: Get StumpWM latest features
+* [Building StumpWM](https://github.com/stumpwm/stumpwm/blob/master/README.md): How to build and get StumpWM latest features
 * [[Compiling SBCL]]: Build yourself SBCL to get latest features.
 
 #### Going beyond
 * [[Modules | Modules]]: Additional features to StumpWM
 * [[Tips and Tricks]]: User's clever Snippets 
 * [[Customize]]: StumpWM init file information
-* [[StumpWM as Desktop Environment]]: Desktop experience
 
-#### Contribute
+#### Help
 ---
 * [[Bugs]]: Reporting bugs and some tips on how to fix bugs
 * [[Suggested improvements]]
-
