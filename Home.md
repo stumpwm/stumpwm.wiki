@@ -33,6 +33,5 @@ Documentation
 * [[Customize]]: StumpWM init file information
 
 #### Help
----
 * [[Bugs]]: Reporting bugs and some tips on how to fix bugs
 * [[Suggested improvements]]
