@@ -12,9 +12,11 @@ Getting SBCL
 ---
 
 Visit SBCL's Download Page to get their latest Tar file:
+
 http://www.sbcl.org/platform-table.html
 
 or Git development version (Recommended):
+
 `git clone git://git.code.sf.net/p/sbcl/sbcl`
 
 
