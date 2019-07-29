@@ -34,9 +34,6 @@ Documentation
 
 #### Contribute
 ---
-* [[Bugs]]: How to file a bug report
+* [[Bugs]]: Reporting bugs and some tips on how to fix bugs
 * [[Suggested improvements]]
 
-#### Help
-* [[Debugging reproducible crashing bugs ]]: More info on how debug StumpWM crashes
-* [[Freezes]]: A page discussing debugging techniques if stumpwm
