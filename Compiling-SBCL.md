@@ -72,6 +72,7 @@ export SBCL_HOME="${HOME}/.local/lib/sbcl"
 ```
 
 NOTE: Make sure to add SBCL binary to your system $PATH:
+
 `echo "export PATH="${HOME}/.local/bin${PATH:+:}$PATH" >> ${HOME}/.bash_profile`
 
 and add in your shell settings file its env variable, eg: .bashrc:
