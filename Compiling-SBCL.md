@@ -64,8 +64,8 @@ That is it, SBCL is installed. You can run it to make sure:
 exec ${HOME}/.local/bin/sbcl
 ```
 
-Recall that we have now to SBCL binaries in our system, so we have to set our
-local binary as priority once, by setting a new HOME to SBCL:
+Recall that we have now two SBCL binaries in our system, so we have to set our
+local binary as priority, by setting a new HOME to SBCL:
 
 ```sh
 export SBCL_HOME="${HOME}/.local/lib/sbcl"
