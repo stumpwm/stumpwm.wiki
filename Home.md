@@ -17,26 +17,26 @@ A Window Manager written entirely in Common Lisp, adhering to a minimalist philo
 
 * [[Background]]: The history behind StumpWM
 * [[Basic Concepts | Basic-Concepts]]: Learn some basic usage commands
-* [[What is Lisp]]: Lisp, the programming language
 
 Documentation
 ---
-#### Common
-* [[StartUp]]:  Quick start to use and modify StumpWM (Info on the
-  info manual)
+#### Getting Started
+* [[StartUp]]:  Quick start to use StumpWM 
 * [[FAQ]]: Frequently Asked Questions
-* [[Customize]]: User contributed .stumpwmrc files and how to write them
-* [[Building StumpWM]] : Get StumpWM latest features
+* [[Building StumpWM]]: Get StumpWM latest features
+* [[Compiling SBCL]]: Build yourself SBCL to get latest features.
 
-#### Customizations
-* [[Modules | Modules]]: Add more features to StumpWM
-* [[Tips and Tricks]]: Interesting Snippets from users. 
-* [[StumpWM as Desktop Environment]]: Making your desktop more comfortable.
+#### Going beyond
+* [[Modules | Modules]]: Additional features to StumpWM
+* [[Tips and Tricks]]: User's clever Snippets 
+* [[Customize]]: StumpWM init file information
+* [[StumpWM as Desktop Environment]]: Desktop experience
 
-#### Help:
+#### Contribute
 ---
 * [[Bugs]]: How to file a bug report
 * [[Suggested improvements]]
+
+#### Help
 * [[Debugging reproducible crashing bugs ]]: More info on how debug StumpWM crashes
 * [[Freezes]]: A page discussing debugging techniques if stumpwm
-
