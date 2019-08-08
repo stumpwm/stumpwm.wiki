@@ -1,8 +1,30 @@
-Tell git about yourself (it can't guess):
+Hacking StumpWM
+------------
 
-`$ git config --global user.name "User Name"`
-`$ git config --global user.email "username@foo.com"`
+Most StumpWM users use Slime's Swank because its easy to hack it with. Lets call it by using StumpWM eval (`C-t :`)
 
+```lisp
+(require 'swank)
+(swank:create-server)
+```
+Once swank loads it returns which port its using, usually `4005`.
+
+Then just call slime setting port to that number:
+
+In Emacs: `m-x slime-connect` with host as either `localhost` or `127.0.0.1` and port as `4005`
+
+A new window will raise in your Emacs buffer with STUMPWM-USER as its prompt.
+
+Then lets run any random program from inside slime
+
+(run-shell-command "vlc")
+
+Thats it. 
+
+Keep it on.
+
+Contributing 
+----
 Hack the Stump:
 
 `$ emacs core.lisp`
