@@ -1,7 +1,7 @@
 Hacking StumpWM
 ------------
 
-Most StumpWM users use Slime's Swank because its easy to hack it with. Lets call with eval (`C-t :`)
+Most users prefer Slime's Swank because its easy to hack with. Call it with eval (`C-t :`)
 
 ```lisp
 (require 'swank)
@@ -23,6 +23,8 @@ Then lets run any random program from inside slime
 Thats it. 
 
 Keep it on.
+
+TIP: You must have to install swank in your system. [QuickLisp](https://www.quicklisp.org) install it easily.
 
 Contributing 
 ----
