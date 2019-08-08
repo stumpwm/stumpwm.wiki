@@ -1,7 +1,7 @@
 Hacking StumpWM
 ------------
 
-Most StumpWM users use Slime's Swank because its easy to hack it with. Lets call it by using StumpWM eval (`C-t :`)
+Most StumpWM users use Slime's Swank because its easy to hack it with. Lets call with eval (`C-t :`)
 
 ```lisp
 (require 'swank)
@@ -9,15 +9,16 @@ Most StumpWM users use Slime's Swank because its easy to hack it with. Lets call
 ```
 Once swank loads it returns which port its using, usually `4005`.
 
-Then just call slime setting port to that number:
+Then just call Slime setting port to that number.
 
+#### Emacs / Slime
 In Emacs: `m-x slime-connect` with host as either `localhost` or `127.0.0.1` and port as `4005`
 
-A new window will raise in your Emacs buffer with STUMPWM-USER as its prompt.
+A new window will raise in your Emacs buffer with `STUMPWM-USER` as its prompt.
 
 Then lets run any random program from inside slime
 
-(run-shell-command "vlc")
+`(run-shell-command "vlc")`
 
 Thats it. 
 
