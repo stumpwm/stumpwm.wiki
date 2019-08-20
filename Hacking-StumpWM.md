@@ -1,30 +1,44 @@
 Hacking StumpWM
-------------
+---
 
-Most users prefer Slime's Swank because its easy to hack with. Call it with eval (`C-t :`)
+### Emacs
+If you use Emacs, as most StumpWM users, Slime's `Swank` and Sly's `Slynk` 
+packages are easy to setup and get it going.
+
+You will need to install their Emacs package and Lisp package, usually with QuickLisp.
+
+Once you have installed one of those, call it in StumpWM with: (`C-t :`)
 
 ```lisp
-(require 'swank)
+(ql:quickload :swank)
 (swank:create-server)
 ```
-Once swank loads it returns which port its using, usually `4005`.
+or
 
-Then just call Slime setting port to that number.
+```lisp
+(ql:quickload :slynk)
+(slynk:create-server :dont-close t)
+```
 
-#### Emacs / Slime
-In Emacs: `m-x slime-connect` with host as either `localhost` or `127.0.0.1` and port as `4005`
+Once swank/slynk load, it returns which port it is using, default `4005`.
 
-A new window will raise in your Emacs buffer with `STUMPWM-USER` as its prompt.
+Next we need to connect Emacs to that port.
 
-Then lets run any random program from inside slime
+#### Connecting Emacs to StumpWM 
+
+In Emacs, call Slime/Sly with `slime-connect` / `sly-connect` with *
+**host** as either `localhost` or `127.0.0.1` and 
+**port** as `4005`
+
+A new window will raise in your Emacs with `STUMPWM-USER` as its prompt.
+
+You are now connected to StumpWM.
+
+To run any random program from Emacs, just write and evaluate in a lisp-mode buffer:
 
 `(run-shell-command "vlc")`
 
-Thats it. 
-
-Keep it on.
-
-TIP: You must have to install swank in your system. [QuickLisp](https://www.quicklisp.org) install it easily.
+Thats it, good hacking. 
 
 Contributing 
 ----
@@ -64,5 +78,3 @@ Update:
 
 `(on branch foo-master)`
 `$ git pull foo`
-
-
