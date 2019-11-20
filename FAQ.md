@@ -86,8 +86,7 @@ If your running StumpWM within a desktop environment, you can probably use the
 external monitor application that is native to the desktop environment.
 
 
-#### My multi screen setup is broken; instead of having a separate frame on each
-     monitor I have a single frame that spans both of them
+#### My multi screen setup is broken; instead of having a separate frame on each monitor I have a single frame that spans both of them
 
 Install the `xdpyinfo` utility; it's used to detect the heads - if it's missing
 StumpWM will assume that there is only one head, hence there will be only one
@@ -115,8 +114,7 @@ supported.
 
 See [[Compiling SBCL|CompilingSBCL]].
 
-#### I'm coming from ratpoison and I want to convert my rc file to work with
-     StumpWM. Where do I start?
+#### I'm coming from ratpoison and I want to convert my rc file to work with StumpWM. Where do I start?
 
 Yeah, this is one of the reasons I'm too afraid to migrate any time soon.
 
@@ -156,8 +154,7 @@ libraries in a C program.
 Either do <kbd>C-t ; pull RET</kbd> and it will prompt you for a window number,
 or bind just "pull" to a key and it will prompt you for a window number.
 
-#### How do I make StumpWM recognize modifiers like ISO_Level3_Shift (aka
-     AltGr)?
+#### How do I make StumpWM recognize modifiers like ISO_Level3_Shift (aka AltGr)?
 
 Although this does not fix the problem, this workaround in ~/.stumpwmrc works:
 
@@ -210,7 +207,7 @@ after that everything goes back to normal.
 
 
 #### When compiling I am getting errors about "clx-system::SB-BSD-SOCKETS"
-      missing
+missing
 
 I am using SBCL, and I have previously been able to build StumpWM just fine from
 GIT, only now I can't anymore, because make throws me "Error during processing
@@ -240,7 +237,7 @@ send lisp commands straight to the lisp running StumpWM. You can completely (or
 slightly, if you prefer) alter its behavior ... while it's running.
 
 #### How do I close a window (read:the equivalent of pressing the x icon in a
-      window manager with borders) in stump?
+window manager with borders) in stump?
 
 <kbd>C-t k</kbd>
 
@@ -260,14 +257,14 @@ command for 0.5 seconds, making your stumpwm slightly slower):
 (replace-hook *key-press-hook* 'key-press-hook)
 
 #### I'm trying to use sprev/snext in my xinerama setup to switch heads, but
-     nothing happens
+nothing happens
 
 snext/sprev only work for non-xinerama multi-head set ups. When Xinerama is
 enabled a head is just a frame, so use the frame commands to switch heads.
 
 #### I'm on gentoo and stumpwm fails to start. It produces the error: There is
-     no applicable method for the generic function #<STANDARD-GENERIC-FUNCTION
-     STUMPWM::SCREEN-MESSAGE-CC (1)> when called with arguments (NIL).
+no applicable method for the generic function #<STANDARD-GENERIC-FUNCTION
+STUMPWM::SCREEN-MESSAGE-CC (1)> when called with arguments (NIL).
 
 You're missing a font package that StumpWM needs to run.
 
