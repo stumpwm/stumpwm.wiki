@@ -5,7 +5,7 @@ Modules are the canonical way to extend StumpWM using Lisp code.
 Being implemented in Lisp, you have all the facilities of a Lisp
 system in your hands to write your own module.
 
-StumpWM searches for modules in the =*data-dir*'/modules'= directory. By default this is =~/.stumpwm.d/modules=. 
+StumpWM searches for modules in the =*data-dir*/modules= directory. By default this is =~/.stumpwm.d/modules=. 
 
 * Contrib Repository
   [[https://github.com/stumpwm/stumpwm-contrib][Stumpwm Contrib]] modules are provided in a separated repository.
