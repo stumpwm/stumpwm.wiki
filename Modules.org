@@ -5,16 +5,22 @@ Modules are the canonical way to extend StumpWM using Lisp code.
 Being implemented in Lisp, you have all the facilities of a Lisp
 system in your hands to write your own module.
 
+StumpWM searches for modules in the *data-dir*‘/modules’ directory. By default this is ‘~/.stumpwm.d/modules’. 
+
 * Contrib Repository
   [[https://github.com/stumpwm/stumpwm-contrib][Stumpwm Contrib]] modules are provided in a separated repository.
 
   Get a copy of all modules:
 
+  If you have the stumpwm repo, you can get the contrib modules by typing `make install-modules` in the stumpwm source directory. Or, you can manually get the contrib modules by cloning the stumpwm-contrib repo to `~/.stumpwm.d/modules`.
+
   #+BEGIN_EXAMPLE
-  git clone https://github.com/stumpwm/stumpwm-contrib ~/stumpwm/contrib
+  git clone https://github.com/stumpwm/stumpwm-contrib ~/.stumpwm.d/modules
   #+END_EXAMPLE
 
-  Its easy to load modules, just insert in your StumpWM init file:
+  After getting the modules, you can see if they are available with the command `list-modules` (Ctrl-t ; list-modules). You will only see modules that existed when stumpwm was started. If you want to refresh the list, you either run (with Ctrl-t :) `(init-load-path *module-dir*)` or `(add-to-load-path <path>)`.
+
+  Once the modules are in the load path, it's easy to load them, just insert in your StumpWM init file:
 
   #+begin_src lisp
   (load-module "foo")
