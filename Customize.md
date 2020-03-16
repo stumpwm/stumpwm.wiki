@@ -26,10 +26,8 @@ Anyway, Feel free to help new users by listing with your init file below.
 
 Note: Provide link and a brief description of any goodies you've hacked up.
 
-* [dbjergaard](https://gist.github.com/dbjergaard/3901500): Random snippets picked up from the internet
 * [alezost](https://github.com/alezost/stumpwmrc): an example of ".stumpwmrc" split into several files
 * [equwal](https://github.com/equwal/stumpwm-init): An init that loads a few lightweight contrib modules.
-* [billzimmerly](https://gist.github.com/dbjergaard/8776184): Show's how to create a custom app menu and run conky
 * [tpine](https://github.com/tpine/.stumpwm.d): yet another .stumpwm.d example
 * [hjones](https://github.com/herbertjones/my-stumpwm-config): ~/.config/stumpwm/ example with summary and highlights.
 * [gwen](http://stumpwm.elektrubadur.se/cgi-bin/wiki/paste.lisp): minimal stumpwd init file.
