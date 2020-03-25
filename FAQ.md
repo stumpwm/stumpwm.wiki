@@ -158,7 +158,8 @@ or bind just "pull" to a key and it will prompt you for a window number.
 
 Although this does not fix the problem, this workaround in ~/.stumpwmrc works:
 
-```lisp (defparameter *shift-map* (make-sparse-keymap)) (define-key *root-map*
+```lisp
+(defparameter *shift-map* (make-sparse-keymap)) (define-key *root-map*
 (kbd "ISO_Level3_Shift") '*shift-map*)
 
 ;; To map the help on C-t AltGr-q: (define-key *shift-map* (kbd "q") "help")
