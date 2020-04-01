@@ -1,5 +1,9 @@
-Some legacy Tips, either wont work anymore, duplicate(add no new info) or are from early 2010:
+> Context
 
+Some of these _Legacy_ Tips may work or not in latest version of StumpWM. 
+Some are duplicate of modern articles with some intereting point, that's why there are still kept here. 
+A few are articles published from before 2010.
+Nonetheless, they provide historical, or if not, one can with minimal effort update those to latest StumpWM version.
 
 
 Frames and windows are concepts borrowed from Emacs and the GNU Screen
