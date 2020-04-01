@@ -54,7 +54,7 @@ folder.
 Once everything is set up, lets install SBCL files:
 
 ```sh
-INSTALL_ROOT="${HOME}/.local" sh install.sh
+sh install.sh --prefix="${HOME}/.local/bin"
 ```
 `INSTALL_ROOT`, set it to `${HOME}.local` as it creates a `bin` folder, if none is existent.
 
