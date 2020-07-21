@@ -28,6 +28,6 @@ Note: Provide link and a brief description of any goodies you've hacked up.
 
 * [alezost](https://github.com/alezost/stumpwmrc): an example of ".stumpwmrc" split into several files
 * [equwal](https://github.com/equwal/stumpwm-init): An init that loads a few lightweight contrib modules.
-* [tpine](https://github.com/tpine/.stumpwm.d): yet another .stumpwm.d example
+* [tpine](https://github.com/tpine/.stumpwm.d): .stumpwm.d which adds init package to asdf and uses it to load init dependencies including stumpwm contrib modules.
 * [hjones](https://github.com/herbertjones/my-stumpwm-config): ~/.config/stumpwm/ example with summary and highlights.
 * [gwen](http://stumpwm.elektrubadur.se/cgi-bin/wiki/paste.lisp): minimal stumpwd init file.
