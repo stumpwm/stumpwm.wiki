@@ -18,7 +18,7 @@ StumpWM searches for modules in the =*data-dir*/modules= directory. By default t
   git clone https://github.com/stumpwm/stumpwm-contrib ~/.stumpwm.d/modules
   #+END_EXAMPLE
 
-  After getting the modules, refresh the list, you either run (with Ctrl-t :) =(init-load-path *module-dir*)= or =(add-to-load-path <path>)=. Now, you can check if they are available by running =list-modules= function (with Ctrl-t :) =(list-modules)=. You will only see modules that existed when stumpwm was started.
+  You will only see modules that existed when stumpwm was started, therefore after getting the modules, refresh the list, by either running (with Ctrl-t :) =(init-load-path *module-dir*)= or =(add-to-load-path <path>)=. Now, you can check if they are available by running =list-modules= function (with Ctrl-t :) =(list-modules)=. 
 
   Once the modules are in the load path, it's easy to load them, just insert in your StumpWM init file:
 
