@@ -45,6 +45,8 @@ Once it initializes, load stumpwm:
  ```lisp
  (asdf:load-system :stumpwm)
  ```
+The above command requires that your installed stumpwm directory should be `~/common-lisp/stumpwm` folder.
+
 Launch stumpwm with (note that ":1" from Xephyr is the display we're launching stumpwm on as well)
  ```lisp
  (stumpwm:stumpwm ":1")
