@@ -62,9 +62,9 @@ to change the prefix from control-t to super-t i.e. windows key plus t
 
 Use the `*top-map*` rather than the `*root-map*`. For example,
 
-(define-key *top-map* (kbd "M-1") "gselect 1")
+```` (define-key *top-map* (kbd "M-1") "gselect 1") ````
 
-Now, pressing Meta-1 (without the prefix key) will call "gselect 1".
+Now, pressing Meta-1 (without the prefix key) will call `gselect 1`.
 
 #### Does StumpWM support having dual-head/multiple monitor setups?
 
