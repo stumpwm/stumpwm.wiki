@@ -35,7 +35,7 @@ StumpWM searches for modules in the =*data-dir*/modules= directory. By default t
 * Community
   An ever growing list of modules contributed by the community.
 
-  + [[https://github.com/diogofsr/pavol][pavol]] :: A simple module to control the volume of one PulseAudio's sink
+  + [[https://github.com/PuercoPop/pavol][pavol]] :: A simple module to control the volume of one PulseAudio's sink
   + [[https://github.com/joseph-gay/stumpwm-contribs][wicd]] :: Commands for connecting to wireless networks
   + [[https://github.com/jdfight/stumpwm-cmus][stumpwm-cmus]] :: Cmus playback control and browsing integration
   + [[https://github.com/mmaul/power][power]] :: Suspend and hibernate commands
