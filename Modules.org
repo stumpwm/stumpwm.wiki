@@ -51,7 +51,7 @@ but there is still work, so this is still relevant.
    and has stumpwm commands that make it easy to set the wallpaper, his
    module is stored on github as stumpwm-wallpaper
 
-   Alice hate's using feh, and wants to use Bob's awesome code. Alice
+   Alice hates using feh, and wants to use Bob's awesome code. Alice
    isn't a lisper, but has been using screen and emacs for a long time.
    Alice types:
    #+BEGIN_EXAMPLE
