@@ -16,7 +16,7 @@ For Debian/Ubuntu: ` $ sudo apt install stumpwm `
 
 For Fedora: ` sudo dnf install stumpwm `
 
-For Gentoo: ` $ sudo emerge --ask x11/wm/stumpwm `
+For Gentoo: ` $ sudo emerge --ask x11-wm/stumpwm `
 
 For Arch Linux: [official wiki](https://wiki.archlinux.org/index.php/stumpwm).
 
