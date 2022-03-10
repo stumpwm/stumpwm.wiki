@@ -146,7 +146,7 @@ X (and all the running windows)
 You'll probably have to modify it to reflect your settings.
 
 Obtain it here:
-[[StumpWMStartScript]]
+~[[StumpWMStartScript]]~ (Link is dead)
 
 # Learning the Ropes
 
