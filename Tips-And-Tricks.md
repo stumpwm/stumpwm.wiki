@@ -941,8 +941,10 @@ In Ubuntu there's no executable called `udisks`. If this is the case, use `udisk
 
 [udisks-glue](https://github.com/fernandotcl/udisks-glue) can be used to automount devices.
 
+***
 
-#### Create Groups on StumpWM Load
+Create Groups on StumpWM Load
+---
 
 I find it useful to predfine groups in StumpWM for my workflow.  I put all my email clients in one group, ticket tracker in another, sysadmin tools in another, and so forth.
 
@@ -952,7 +954,7 @@ For me, this makes it mentally easy to visualize where everything is located and
 
 Here is the function for creating groups on startup:
 
-```cl
+```lisp
    (setf (group-name (first (screen-groups (current-screen)))) "comms")
 (run-commands
  "gnewbg Graphics"
