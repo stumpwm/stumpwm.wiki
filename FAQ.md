@@ -5,7 +5,7 @@ will answer it.
 
 You can ask for more answers on our:
 
-**IRC channel**: #stumpwm on https://freenode.net/
+**IRC channel**: #stumpwm on irc.libera.chat (https://libera.chat/)
 
 **Mailing list**: http://mail.nongnu.org/mailman/listinfo/stumpwm-devel
 
