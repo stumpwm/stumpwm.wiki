@@ -940,3 +940,31 @@ In Ubuntu there's no executable called `udisks`. If this is the case, use `udisk
 - udisks-glue
 
 [udisks-glue](https://github.com/fernandotcl/udisks-glue) can be used to automount devices.
+
+
+#### Create Groups on StumpWM Load
+
+I find it useful to predfine groups in StumpWM for my workflow.  I put all my email clients in one group, ticket tracker in another, sysadmin tools in another, and so forth.
+
+In the following example, I create 9 workspaces, give them unique names and at the end switch to workspace 9 as my default group.  My default workspace (in this example) is group 9 because of the location of the 0 key throws off the symmetry of the default starting group being in any other numerical location.  So, typically, I will be working in group 9, have a few predefined groups stacked in groups 1, 2, 3 (etc) and then any apps I need to keep open just get thrown into groups in between 9 and the predefined groups.
+
+For me, this makes it mentally easy to visualize where everything is located and allows me enough flexibility to jumpt into an unused workgroup if I have an emergency and need to address an issue really quickly with tools that are not part of my normal workflow.
+
+Here is the function for creating groups on startup:
+
+```cl
+   (setf (group-name (first (screen-groups (current-screen)))) "comms")
+(run-commands
+ "gnewbg Graphics"
+ "gnewbg Email"
+ "gnewbg System-Admin"
+ "gnewbg ->"
+ "gnewbg -->"
+ "gnewbg --->"
+ "gnewbg ---->"
+ "gnewbg ----->"
+ "gnewbg [..DEFAULT..]")
+(run-commands "gselect 9")
+```
+
+***
