@@ -952,21 +952,21 @@ In the following example, I create 9 workspaces, give them unique names and at t
 
 For me, this makes it mentally easy to visualize where everything is located and allows me enough flexibility to jumpt into an unused workgroup if I have an emergency and need to address an issue really quickly with tools that are not part of my normal workflow.
 
-Here is the function for creating groups on startup:
+Here is the code I use for creating groups on startup, if there are more elegant ways to do this, please feel free to edit:
 
 ```lisp
    (setf (group-name (first (screen-groups (current-screen)))) "comms")
-(run-commands
- "gnewbg Graphics"
- "gnewbg Email"
- "gnewbg System-Admin"
- "gnewbg ->"
- "gnewbg -->"
- "gnewbg --->"
- "gnewbg ---->"
- "gnewbg ----->"
- "gnewbg [..DEFAULT..]")
-(run-commands "gselect 9")
+     (run-commands
+      "gnewbg Graphics"
+      "gnewbg Email"
+      "gnewbg System-Admin"
+      "gnewbg ->"
+      "gnewbg -->"
+      "gnewbg --->"
+      "gnewbg ---->"
+      "gnewbg ----->"
+      "gnewbg [..DEFAULT..]")
+    (run-commands "gselect 9")
 ```
 
 ***
