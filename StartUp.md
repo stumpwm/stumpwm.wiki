@@ -26,7 +26,7 @@ Some package managers can provide packages not available on your distro, easily 
 
 [QuickLisp](https://www.quicklisp.org/beta/): ` $ (ql:quickload "stumpwm") `
 
-[GNU GUix](https://guix.gnu.org/manual/en/html_node/Binary-Installation.html):  `$ guix package -i stumpwm` 
+[GNU Guix](https://guix.gnu.org/manual/en/html_node/Binary-Installation.html):  `$ guix package -i stumpwm` 
 
 [Nix](https://nixos.org/nix/):  ` $ nix-env --install stumpwm `
 
