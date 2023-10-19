@@ -22,7 +22,7 @@ StumpWM repository includes a sample of init file called `sample-stumpwmrc.lisp`
 
 There are many example StumpWM init files around the internet that are easily found with Search Engines as Google or DuckDuckGo.
 
-Anyway, Feel free to help new users by listing with your init file below.
+Anyway, feel free to help new users by listing with your init file below.
 
 Note: Provide link and a brief description of any goodies you've hacked up.
 
